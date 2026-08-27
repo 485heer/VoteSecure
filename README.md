@@ -10,6 +10,6 @@ VoteSecure is a responsive full-stack MERN application designed for secure, tran
 - **Responsive Dashboard:** Visual election results, voter turnout statistics, and real-time activity logs built with React and Tailwind CSS.
 
 ### 🛠️ Tech Stack
-- **Frontend:** React, React Router, Tailwind CSS, Axios
+- **Frontend:** React, React Router, Tailwind CSS
 - **Backend:** Node.js, Express.js, JSON Web Tokens (JWT)
-- **Database:** MongoDB, Mongoose ODM
+- **Database:** MongoDB
